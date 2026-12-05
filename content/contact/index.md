@@ -34,7 +34,7 @@ sections:
       office_hours:
         - 'Dienstag bis Freitag 8:00-12:00 und 14:00-18:00'
         - '**Montag und Samstag Geschlossen**'
-        - '**Geschlossen wegen Fortbildung:** 14. bis 18. September'
+        - '**Betriebsurlaub:** 23.12.26 - 05.01.27'
       appointment_url: ''
     
       # Automatically link email and phone or display as text?
